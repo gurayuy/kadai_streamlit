@@ -36,3 +36,6 @@ pred = float(np.clip(reg.predict(value_df)[0], 0, 100))
 st.write('## Prediction')
 st.write(f'予測される日中の疲労度スコアは {pred:.1f} 点(0〜100)です。平均は38点です。')
 st.caption('テストデータでの平均誤差(MAE)は、約8.6点でした。')
+
+print (type(reg))
+print (type(reg).__module__)
